@@ -10,7 +10,7 @@ Unzip docx and check it.
 
 Load and browse registries (C\Windows\System32\config)
 
-HKEY_CURRENT_CONFIG - Display settings, printer configs, and device settings that may change between hardware profiles.
+**HKEY_CURRENT_CONFIG** - Display settings, printer configs, and device settings that may change between hardware profiles.
 
 HKEY_CURRENT_USER - User environment variables, Mapped drives, Desktop settings, screen savers, Control Panel preferences, Installed applications’ user-specific settings
 
