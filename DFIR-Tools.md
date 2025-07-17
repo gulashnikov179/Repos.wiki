@@ -21,3 +21,10 @@ Load and browse registries (C\Windows\System32\config)
 **HKEY_LOCAL_MACHINE\Software** - Global app settings. Installed apps, drivers, licensing.
 
 **HKEY_LOCAL_MACHINE\System** -  System boot & services. Services, drivers, control sets.
+
+* **ShellBags**
+
+Store information about user preferences and interactions with folders in the file system so if user opened any folders then it will be stores in ShellBag and that ShellBag is stored in UsrClass registry hive for each user.
+
+`C:\Users\<UserName>\AppData\Local\Microsoft\Windows`
+
